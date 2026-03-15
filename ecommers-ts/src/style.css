@@ -1,0 +1,367 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /*1 rem = a 10px*/
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+/*Global*/
+
+body {
+
+    font-size: 1.6rem;
+    line-height: 2;
+    /*Base de 15 px*/
+}
+
+h1,
+h2,
+h3 {
+
+    margin: 0 0 5rem 0;
+}
+
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+img {
+    /*Esto sirve para la imagen ya que le dice que solo tome el 100% del div o contenedor en el que se encuentra*/
+    max-width: 100%;
+
+    /*Cubre todo el ancho con el max-whit pero le falta en altura asi que eso se arregla con display block*/
+    display: block;
+}
+
+
+.btn {
+    background-color: #8cbc00;
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background-color .3s ease;
+    text-align: center;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #769c02;
+    cursor: pointer;
+}
+
+/**Utilidades**/
+
+.text-center {
+    text-align: center;
+}
+
+
+.container {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+
+.text-margin-top {
+    margin-top: 5rem;
+}
+
+.text-margin-bottom {
+    margin-bottom: 5rem;
+}
+
+
+
+/**Header**/
+
+.title-ecommers span {
+    color: #037bc0;
+}
+
+.container-nav-header {
+    border-top: 1px solid #e1e1e1;
+}
+
+.nav-main {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 2rem 0;
+}
+
+.hero {
+    background-image: url(../img/principal.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 55rem;
+}
+
+
+/**Categorias**/
+
+.list-categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.categories img {
+    width: 100%;
+}
+
+.categories a {
+    display: block;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+
+.categories a:hover {
+    background-color: #037bc0;
+    color: #fff;
+    border-bottom-right-radius: 1rem;
+}
+
+/**Sobre Nosotros**/
+
+.contianer-us-main {
+    margin: 5rem 0;
+}
+
+.contianer-us-main {
+    background-image: linear-gradient(to right, transparent 50%, #037bc0 50%, #037bc0 50%), url(../img/nosotros.jpg);
+    background-position: left center;
+    padding: 10rem 0;
+    background-repeat: no-repeat;
+    background-size: 100%, 150rem;
+}
+
+.container-us {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.text-us {
+    flex-basis: 50%;
+    padding-left: 5rem;
+    color: #fff;
+}
+
+
+
+/**Productos**/
+
+.list-products {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2rem;
+}
+
+.products {
+    background-color: #037bc0;
+}
+
+.products:nth-child(1) {
+    grid-column: 1/7;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+
+.products:nth-child(1) img {
+    height: 43rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.products:nth-child(2) {
+    grid-column: 1/4;
+}
+
+.products:nth-child(3) {
+    grid-column: 4/7;
+}
+
+.products:nth-child(2) img,
+.products:nth-child(3) img {
+    height: 30rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.products:nth-child(4) {
+    grid-column: 1/3;
+}
+
+.products:nth-child(5) {
+    grid-column: 3/5;
+}
+
+.products:nth-child(6) {
+    grid-column: 5/7;
+}
+
+.products:nth-child(4) img,
+.products:nth-child(5) img,
+.products:nth-child(6) img {
+    height: 30rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+
+.text-product {
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+}
+
+.text-product h3 {
+    margin: 0;
+}
+
+.text-product p {
+    margin: 0 0 .5rem 0;
+}
+
+.text-product p {
+    margin: 0 0 .5rem 0;
+}
+
+.text-product .price {
+    font-weight: 700;
+    font-size: 2.8rem;
+}
+
+/**Footer**/
+
+.container-footer-main {
+    border-top: 1px solid #e1e1e1;
+    padding-top: 5rem;
+}
+
+.list-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.list-footer h3 {
+    margin: 0 0 .5rem 0;
+}
+
+.nav-footer a {
+    display: block;
+}
+
+
+
+
+
+/**Generado Con IA**/
+
+/* Contenedor alineado a la derecha */
+
+
+.ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Submenu como referencia */
+.submenu {
+    position: relative;
+    list-style: none;
+}
+
+/* Imagen del carrito */
+#img-carrito {
+    width: 3rem;
+    cursor: pointer;
+
+}
+
+/* Carrito oculto */
+#carrito {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: #fff;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    width: 400px;
+    z-index: 10;
+}
+
+/* Mostrar carrito al hover */
+.submenu:hover #carrito,
+#carrito:hover {
+    display: block;
+}
+
+/* Tabla */
+#lista-carrito th,
+#lista-carrito td {
+    padding: 0.5rem;
+    text-align: center;
+}
+
+/* Imagen del producto */
+#lista-carrito img {
+    width: 7rem;
+}
+
+/* Botón vaciar */
+
+.aux {
+    display: flex;
+    justify-content: space-between;
+}
+
+#vaciar-carrito {
+    margin-top: 1rem;
+    border: 1px solid #e1e1e1;
+    padding: 1rem;
+    flex-basis: 70%;
+    text-align: center;
+
+}
+
+.cost {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.borrar-curso {
+    color: #ff0000;
+    font-weight: 700;
+    font-size: 2rem;
+    transition: color .3s ease;
+}
+
+.borrar-curso:hover {
+    color: #a70404;
+}
